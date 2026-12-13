@@ -1,7 +1,7 @@
 # ZMK Scroll Snap Module
 
-[![ZMK v0.3](https://github.com/kot149/zmk-scroll-snap/actions/workflows/test-zmk-03.yml/badge.svg?branch=v1)](https://github.com/kot149/zmk-scroll-snap/actions/workflows/test-zmk-03.yml)
-[![ZMK v0.4](https://github.com/kot149/zmk-scroll-snap/actions/workflows/test-zmk-04.yml/badge.svg?branch=v1)](https://github.com/kot149/zmk-scroll-snap/actions/workflows/test-zmk-04.yml)
+[![ZMK v0.3](https://github.com/kot149/zmk-scroll-snap/actions/workflows/upstream-zmk-03.yml/badge.svg?branch=v1)](https://github.com/kot149/zmk-scroll-snap/actions/workflows/upstream-zmk-03.yml)
+[![ZMK v0.4](https://github.com/kot149/zmk-scroll-snap/actions/workflows/upstream-zmk-04.yml/badge.svg?branch=v1)](https://github.com/kot149/zmk-scroll-snap/actions/workflows/upstream-zmk-04.yml)
 
 A ZMK module that provides a scroll snap feature: align the 360-degree xy scroll direction to the nearest axis.
 
